@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.pytest_cache/
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+test_environment/test_files/experiments/*
+!test_environment/test_files/experiments/.gitkeep
+*.sqlite3-shm
+*.sqlite3-wal

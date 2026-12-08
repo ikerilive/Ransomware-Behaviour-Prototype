@@ -1,0 +1,10 @@
+{
+  "window_seconds": 8.0,
+  "minimum_events": 18,
+  "minimum_unique_files": 9,
+  "minimum_modifies": 4,
+  "minimum_renames": 5,
+  "minimum_deletes": 5,
+  "cooldown_seconds": 15.0,
+  "note": "These parameters are loaded whenever a new monitoring session starts. They are demonstration settings, not validated malware thresholds."
+}

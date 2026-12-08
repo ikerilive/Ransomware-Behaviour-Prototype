@@ -1,0 +1,5 @@
+# The Windows desktop prototype needs no extra pip packages.
+watchdog>=4,<8
+streamlit>=1.39,<2
+# Only needed for the optional grouped-run machine learning comparison:
+scikit-learn>=1.4,<2
